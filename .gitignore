@@ -1,0 +1,29 @@
+# Python / srodowisko
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Duze pliki danych i checkpointy (poza limitem GitHub / licencje)
+data/*.pt
+*.pt
+*.pth
+
+# Pliki tymczasowe LaTeX
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.bbl
+report/*.blg
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+
+# Systemowe / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
