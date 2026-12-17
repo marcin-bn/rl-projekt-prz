@@ -1,0 +1,3 @@
+agent,psnr_db,psnr_std,ssim,ssim_std,mse,mean_return,return_std,radius_early,radius_late
+random,8.1515,1.6183,0.0333,0.0194,0.163675,0.7131,0.2147,1.9916,1.9811
+heuristic,16.7268,1.7642,0.36,0.0867,0.02296,2.6788,0.4731,4.2607,1.1862
