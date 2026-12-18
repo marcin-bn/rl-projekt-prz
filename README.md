@@ -23,6 +23,7 @@ rl-projekt-prz/
 ├── results/
 │   ├── baselines_smooth/   # zapisane wyniki agentów bazowych na zbiorze test (pędzel smooth)
 │   └── baselines_oil/      # zapisane wyniki agentów bazowych na zbiorze test (pędzel oil)
+├── report/                 # raport projektowy
 ├── requirements.txt
 └── README.md
 ```
